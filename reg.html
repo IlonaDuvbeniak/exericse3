@@ -5,19 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registration</title>
+    <link rel="stylesheet" href="normalize/node_modules/normalize.css/normalize.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="container">
-        <div class="heading">
-            <h1>Registration</h1>
+        <div>
+            <h1>Welcome!</h1>
         </div>
 
         <form action="reg.html" method="get">
             <div class="input">
-                    <input type="text" id="first-name" placeholder="First name">
-                    <input type="text" id="last-name" placeholder="Last name">
+                <input type="text" id="first-name" placeholder="First name">
+                <input type="text" id="last-name" placeholder="Last name">
             </div>
 
             <div class="input">
@@ -25,7 +26,7 @@
             </div>
 
             <div class="input">
-                <input type="email" id="email-send" placeholder="Confirm emial">
+                <input type="email" id="email-send" placeholder="Confirm email">
             </div>
 
             <div class="input">
@@ -54,27 +55,33 @@
                 </div>
             </div>
 
-            <div class="check-box">
-                <input type="checkbox" id="art">
-                <label for="art">Art</label>
+            <div class="check-box-container">
+                <h4>What is your hobby?</h4>
+                <div class="check-box">
+                    <input type="checkbox" id="art">
+                    <label for="art">Art</label>
+                </div>
+
+                <div class="check-box">
+                    <input type="checkbox" id="reading">
+                    <label for="reading">Reading</label>
+                </div>
+
+                <div class="check-box">
+                    <input type="checkbox" id="dance">
+                    <label for="dance">Dancing</label>
+                </div>
             </div>
 
-            <div class="check-box">
-                <input type="checkbox" id="reading">
-                <label for="reading">Reading</label>
-            </div>
-
-            <div class="check-box">
-                <input type="checkbox" id="dance">
-                <label for="dance">Dancing</label>
-            </div>
-
-            <div class="input">
-                <textarea name="story" id="story" placeholder="Write more about you" rows="4"></textarea>
+            <div class="text">
+                <h4>Do you have something else to tell?</h4>
+                <div class="input">
+                    <textarea name="story" id="story" placeholder="Write more about you..." rows="4"></textarea>
+                </div>
             </div>
 
             <div>
-                <input type="submit" id="sbbutton" placeholder="Sign up">
+                <input class="button" type="submit" id="sbbutton" value="Send">
             </div>
         </form>
 
